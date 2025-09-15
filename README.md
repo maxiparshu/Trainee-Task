@@ -7,9 +7,16 @@
 * **Docker** >= 20.x  
 * **Docker Compose** >= 2.x  
 * JDK 17 
+## Скачивание проекта
 
+Скачать проект с GitHub:
+```bash
+git clone https://github.com/maxiparshu/Trainee-Task.git
+cd Trainee-Task
 ```
-Запустить:
+## Запустить:
+
+```bash
 docker compose up -d
 ```
 * Зайти в контейнер БД:
