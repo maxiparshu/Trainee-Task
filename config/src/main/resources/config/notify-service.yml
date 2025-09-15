@@ -1,0 +1,19 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: maximparshu@gmail.com
+    password: mghkvzdcdybvgnqo
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls.enable: true
+
+  sleuth:
+    sampler:
+      probability: 1.0
+
+logging:
+  level:
+    krainet.trainee: INFO

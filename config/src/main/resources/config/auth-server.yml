@@ -1,0 +1,14 @@
+server:
+  port: 0
+spring:
+  sleuth:
+    sampler:
+      probability: 1.0
+
+logging:
+  level:
+    krainet.trainee: INFO
+
+app.jwt:
+  secret: secretKeySpringBootAppWithSpecifiedLengthAga
+  expirationMs: 3600000

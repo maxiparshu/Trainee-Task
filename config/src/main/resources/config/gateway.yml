@@ -1,0 +1,21 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+          routes:
+            - id: users
+              uri: lb://auth-server
+              predicates:
+                - Path=/api/users/**
+                - Method=GET,POST, PUT, DELETE
+            - id: auth
+              uri: lb://auth-server
+              predicates:
+                - Path=/api/auth/**
+                - Method=GET,POST, PUT
+
